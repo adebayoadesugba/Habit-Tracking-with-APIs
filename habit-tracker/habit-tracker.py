@@ -1,7 +1,7 @@
 import requests
 from datetime import datetime
-TOKEN = "CA62tyuejklwdiuwyeujwe"
-USERNAME = "devbizzle"
+TOKEN = "your_token_here"
+USERNAME = "your_username_here"
 
 user_parameters = {
     "token": TOKEN,
